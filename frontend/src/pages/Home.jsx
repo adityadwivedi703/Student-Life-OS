@@ -13,8 +13,30 @@ const Home = () => {
   return (
     <div className="App">
       {/* Hero Section */}
-      <section style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '64px 0' }}>
-        <div className="container" style={{ textAlign: 'center' }}>
+      <section style={{ 
+        minHeight: '100vh', 
+        display: 'flex', 
+        alignItems: 'center', 
+        justifyContent: 'center', 
+        padding: '64px 0',
+        position: 'relative',
+        overflow: 'hidden'
+      }}>
+        {/* Abstract background image */}
+        <div style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          right: 0,
+          bottom: 0,
+          backgroundImage: 'url(https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          opacity: 0.08,
+          zIndex: 0
+        }}></div>
+        
+        <div className="container" style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <div className="animate-fade-in">
             <h1 className="display-lg" style={{ marginBottom: '24px', maxWidth: '900px', margin: '0 auto' }}>
               A smarter system for students overwhelmed by studies, stress, and uncertainty.
@@ -22,13 +44,29 @@ const Home = () => {
             <p className="body-lg" style={{ marginTop: '24px', maxWidth: '700px', margin: '24px auto 0', color: 'var(--text-secondary)' }}>
               Student Life OS helps students regain focus, reduce mental overload, and gain clarity about what to do next — academically and personally.
             </p>
-            <button 
-              className="btn-primary" 
-              style={{ marginTop: '48px' }}
-              onClick={() => scrollToSection('what-is-section')}
-            >
-              Explore the System
-            </button>
+            
+            {/* CTA Buttons */}
+            <div style={{ display: 'flex', gap: '16px', justifyContent: 'center', marginTop: '48px', flexWrap: 'wrap' }}>
+              <button 
+                className="btn-primary" 
+                onClick={() => scrollToSection('what-is-section')}
+              >
+                Explore the System
+              </button>
+              <a 
+                href="https://forms.gle/3RAdujs4n3sMh4xp7"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+              >
+                Join Early Access
+              </a>
+            </div>
+            
+            <p className="body-sm" style={{ marginTop: '24px', color: 'var(--text-muted)', maxWidth: '600px', margin: '24px auto 0' }}>
+              Student Life OS is in early development. Student feedback helps shape future versions.
+            </p>
           </div>
         </div>
       </section>
