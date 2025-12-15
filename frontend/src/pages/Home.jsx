@@ -178,8 +178,22 @@ const Home = () => {
       </section>
 
       {/* Focus & Productivity Module */}
-      <section style={{ padding: '80px 0' }}>
-        <div className="container">
+      <section id="focus-section" style={{ padding: '80px 0', position: 'relative', overflow: 'hidden' }}>
+        {/* Abstract background */}
+        <div style={{
+          position: 'absolute',
+          top: 0,
+          right: 0,
+          width: '40%',
+          height: '100%',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1504548840739-580b10ae7715)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          opacity: 0.05,
+          zIndex: 0
+        }}></div>
+        
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '24px' }}>
               <div style={{ width: '56px', height: '56px', background: 'var(--accent-bg)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -190,20 +204,42 @@ const Home = () => {
             <p className="body-lg" style={{ marginBottom: '32px' }}>Breaking procrastination cycles and building sustainable study routines.</p>
             
             <div style={{ display: 'grid', gap: '24px' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Break Procrastination Cycles</h3>
                 <p className="body-md">Learn practical techniques to overcome procrastination patterns and start taking action on important tasks.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Improve Daily Focus</h3>
                 <p className="body-md">Develop consistent habits that enhance concentration and minimize digital distractions during study sessions.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Build Sustainable Routines</h3>
                 <p className="body-md">Create realistic study schedules that work with your energy levels and lifestyle, not against them.</p>
               </div>
+            </div>
+            
+            {/* Module CTA */}
+            <div style={{ textAlign: 'center', marginTop: '48px' }}>
+              <button 
+                className="btn-primary"
+                onClick={() => scrollToSection('career-section')}
+              >
+                Explore Career Clarity Module
+              </button>
             </div>
           </div>
         </div>
