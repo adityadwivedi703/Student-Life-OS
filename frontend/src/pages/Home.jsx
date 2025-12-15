@@ -183,6 +183,16 @@ const Home = () => {
                 </div>
               </div>
             </div>
+            
+            {/* CTA to modules */}
+            <div style={{ textAlign: 'center', marginTop: '48px' }}>
+              <button 
+                className="btn-primary"
+                onClick={() => scrollToSection('focus-section')}
+              >
+                Explore System Modules
+              </button>
+            </div>
           </div>
         </div>
       </section>
