@@ -131,6 +131,16 @@ const Home = () => {
               <strong>Data Transparency:</strong> These visualizations are based on insights from academic research and global student surveys on digital distraction, procrastination, and academic stress. The graphs are designed to communicate trends clearly, not to claim exact numerical measurements.
             </p>
           </div>
+          
+          {/* CTA to explore solution */}
+          <div style={{ textAlign: 'center', marginTop: '48px' }}>
+            <button 
+              className="btn-primary"
+              onClick={() => scrollToSection('what-is-section')}
+            >
+              Discover the Solution
+            </button>
+          </div>
         </div>
       </section>
 
