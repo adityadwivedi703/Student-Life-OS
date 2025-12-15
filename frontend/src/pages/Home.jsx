@@ -382,7 +382,7 @@ const Home = () => {
       </section>
 
       {/* Real-World Impact */}
-      <section style={{ padding: '80px 0', background: 'var(--bg-secondary)' }}>
+      <section id="impact-section" style={{ padding: '80px 0', background: 'var(--bg-secondary)' }}>
         <div className="container">
           <h2 className="display-sm" style={{ textAlign: 'center', marginBottom: '48px' }}>Why This Matters</h2>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '32px', maxWidth: '1000px', margin: '0 auto' }}>
@@ -417,6 +417,31 @@ const Home = () => {
               <h3 className="h3" style={{ marginBottom: '12px' }}>Healthier Mindset</h3>
               <p className="body-md">A more balanced and sustainable approach to academic life.</p>
             </div>
+          </div>
+          
+          {/* Early Access CTA Section */}
+          <div style={{ 
+            maxWidth: '700px', 
+            margin: '80px auto 0', 
+            textAlign: 'center',
+            background: 'var(--bg-primary)',
+            padding: '48px 32px',
+            borderRadius: '16px',
+            border: '1px solid var(--border-subtle)'
+          }}>
+            <h3 className="h2" style={{ marginBottom: '16px' }}>Be Part of the Journey</h3>
+            <p className="body-md" style={{ marginBottom: '32px', color: 'var(--text-secondary)' }}>
+              Student Life OS is in early development. Student feedback helps shape future versions.
+            </p>
+            <a 
+              href="https://forms.gle/3RAdujs4n3sMh4xp7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+              style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
+            >
+              Join Early Access
+            </a>
           </div>
         </div>
       </section>
