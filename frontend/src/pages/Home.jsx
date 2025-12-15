@@ -314,8 +314,22 @@ const Home = () => {
       </section>
 
       {/* Stress & Mental Load Module */}
-      <section style={{ padding: '80px 0' }}>
-        <div className="container">
+      <section id="stress-section" style={{ padding: '80px 0', position: 'relative', overflow: 'hidden' }}>
+        {/* Abstract background */}
+        <div style={{
+          position: 'absolute',
+          top: 0,
+          right: 0,
+          width: '40%',
+          height: '100%',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1587784587244-46deb679f499)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          opacity: 0.05,
+          zIndex: 0
+        }}></div>
+        
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '24px' }}>
               <div style={{ width: '56px', height: '56px', background: 'var(--accent-bg)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -326,20 +340,42 @@ const Home = () => {
             <p className="body-lg" style={{ marginBottom: '32px' }}>Supporting students through exam stress, anxiety, and mental overload.</p>
             
             <div style={{ display: 'grid', gap: '24px' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Manage Exam Stress</h3>
                 <p className="body-md">Learn techniques to reduce anxiety during exam periods and maintain emotional balance under pressure.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Reduce Mental Overload</h3>
                 <p className="body-md">Develop strategies to organize thoughts, prioritize effectively, and prevent overwhelm from multiple responsibilities.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Build Emotional Clarity</h3>
                 <p className="body-md">Create calm structure that helps process emotions and maintain a healthier academic mindset.</p>
               </div>
+            </div>
+            
+            {/* Module CTA */}
+            <div style={{ textAlign: 'center', marginTop: '48px' }}>
+              <button 
+                className="btn-primary"
+                onClick={() => scrollToSection('impact-section')}
+              >
+                See Real-World Impact
+              </button>
             </div>
           </div>
         </div>
