@@ -246,8 +246,22 @@ const Home = () => {
       </section>
 
       {/* Career Clarity Module */}
-      <section style={{ padding: '80px 0', background: 'var(--bg-secondary)' }}>
-        <div className="container">
+      <section id="career-section" style={{ padding: '80px 0', background: 'var(--bg-secondary)', position: 'relative', overflow: 'hidden' }}>
+        {/* Abstract background */}
+        <div style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width: '40%',
+          height: '100%',
+          backgroundImage: 'url(https://images.unsplash.com/photo-1678719295944-66a262451fed)',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+          opacity: 0.04,
+          zIndex: 0
+        }}></div>
+        
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
           <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '24px' }}>
               <div style={{ width: '56px', height: '56px', background: 'var(--accent-bg)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -258,20 +272,42 @@ const Home = () => {
             <p className="body-lg" style={{ marginBottom: '32px' }}>Reducing confusion about academic and career decisions through guided thinking.</p>
             
             <div style={{ display: 'grid', gap: '24px' }}>
-              <div style={{ background: 'var(--bg-primary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer', background: 'var(--bg-primary)' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Understand Your Current Stage</h3>
                 <p className="body-md">Gain perspective on where you are in your academic journey and what naturally comes next.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-primary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer', background: 'var(--bg-primary)' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Think Clearly About Future Paths</h3>
                 <p className="body-md">Explore different options and possibilities without pressure, making informed decisions at your own pace.</p>
               </div>
               
-              <div style={{ background: 'var(--bg-primary)', padding: '32px', borderRadius: '16px', border: '1px solid var(--border-subtle)' }}>
+              <div 
+                className="feature-card"
+                style={{ cursor: 'pointer', background: 'var(--bg-primary)' }}
+                onClick={() => scrollToSection('what-is-section')}
+              >
                 <h3 className="h3" style={{ marginBottom: '12px' }}>Guided Decision-Making</h3>
                 <p className="body-md">Receive structured guidance that helps clarify thoughts, not forced recommendations or rigid paths.</p>
               </div>
+            </div>
+            
+            {/* Module CTA */}
+            <div style={{ textAlign: 'center', marginTop: '48px' }}>
+              <button 
+                className="btn-primary"
+                onClick={() => scrollToSection('stress-section')}
+              >
+                Explore Stress & Mental Well-being Module
+              </button>
             </div>
           </div>
         </div>
